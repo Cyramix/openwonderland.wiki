@@ -1,1 +1,291 @@
-Welcome to the openwonderland wiki!
+#labels Featured
+_This material is distributed under the <a href="http://www.gnu.org/licenses/gpl-2.0.html">GNU General Public License Version 2</a>_.   
+_To obtain a copy of the original source code, make a request on the <a href="http://groups.google.com/group/openwonderland">Wonderland Forum</a>_.
+
+==Open Wonderland Documentation Wiki==
+
+[OpenWonderland#For_Everyone Everyone] |
+[OpenWonderland#For_Users Users] |
+[OpenWonderland#For_System_Administrators Sys Admins] |
+[OpenWonderland#For_Content_Developers Content Developers] |
+[OpenWonderland#For_Developers Developers] |
+[OpenWonderland#For_Students Students] |
+[OpenWonderland#Historic Historic] |
+
+==For Everyone==
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[http://openwonderland.org Open Wonderland web site]</td>
+  <td>The web site contains FAQs, pointers to community resources, instructions on downloading software, and many other helpful resources</td>
+</tr>
+<tr>
+  <td width="25%">[http://blogs.openwonderland.org/ Wonderblog]</td>
+  <td>The blog features articles from the open source community describing projects and events related to Open Wonderland. </td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Topics Community Wiki]</td>
+  <td>This wiki contains a constantly growing collection of documentation, notes from community meetings, video links, and other useful resources.</td>
+</tr>
+
+<tr><td></td></tr>
+</table>
+
+==For Users==
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[WebStart05 Launching the Client]</td>
+  <td>This tutorial describes how users launch the Open Wonderland client using Java(TM) Web Start.</td>
+</tr>
+<tr>
+  <td width="25%">[http://owf1.openwonderland.org:8080/quickstartguide/quickstartguide/QuickstartTOC.html Quickstart Guides]</td>
+  <td>This set of very short guides provides a brief introduction to the basic features of Open Wonderland. These guides are also available in-world from the Help menu.</td>
+</tr>
+<tr>
+  <td class="left">[http://sites.google.com/site/openwonderland/tutorials/learning-the-basics-tutorial Learning the Basics]</td>
+  <td class="right">Introductory user-focused tutorial explaining how to start Wonderland and use the basic features.</td>
+</tr>
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=Troubleshooting%20and%20Testing Troubleshooting and Testing]</td>
+  <td class="right">This document contains troubleshooting information applicable to everyone as well as more advanced topics for system administrators and developers.</td>
+</tr>
+<tr>
+  <td>[https://sites.google.com/site/openwonderland/tutorials/troubleshooting-tips Troubleshooting Tips]</td>
+  <td>Tips for handling a variety of problems new users might encountered running Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandClientSpecs05 Client Hardware Performance]</td>
+  <td>This page lists the reported performance of various hardware and software configurations with Open Wonderland</td>
+</tr>
+
+<tr><td></td></tr>
+</table>
+
+==For System Administrators==
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[http://openwonderland.org/download/modules?cat=add_ons Wonderland Module Warehouse]</td>
+  <td>Collection of Wonderland "apps" available to download and install in your own Wonderland server.</td>
+</tr>
+<tr>
+  <td width="25%">[http://openwonderland.org/index.php?option=com_content&view=article&id=70&Itemid=64 Download and Install Wonderland]</td>
+  <td>Leads you step-by-step to download, install, configure, and run Open Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Server%20Administration%20Console%20Guide Wonderland Server Administration Console Guide]</td>
+  <td>A reference guide for configuring and administering the Open Wonderland server via a web-based interface.</td>
+</tr>
+<tr>
+  <td>[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandConfigureFirewall05.pdf Firewall Configuration]</td>
+  <td>This tutorial describes how to configure Open Wonderland if your server is behind a firewall or NAT.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Open%20Wonderland%20v0.5%20Configuring%20Authentication Configuring Authentication]</td>
+  <td>This tutorial describes how to configure authentication for Open Wonderland</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Connecting%20to%20the%20Telephone%20Network Connecting to the Telephone Network]</td>
+  <td>This guide explains how to connect a Wonderland installation to the telephone network. For original documentation see: [http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandPhoneSetup Project Wonderland Phone Setup Guide] and [http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandTelephoneAdmin?TWIKISID=85e154924b7dd7b9d15444109d6af36b Telephone Integration]</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Creating%20Backups Creating Backups]</td>
+  <td>Several strategies for backing up your Wonderland worlds.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Sysadmin%20Tips Sys Admin Tips]</td>
+  <td>Some tips for managing Wonderland-related processes.</td>
+</tr>
+
+<tr>
+  <td>[https://docs.google.com/document/d/15R7K6pVkkfeb1VJPCk_LPMNkGfnHwziI2mWvSynlOuY/edit World Builder Installation and Usage]</td>
+  <td>This guide covers how to install the World Builder module and how to use the Builder</td>
+</tr>
+
+
+
+<tr><td></td></tr>
+</table>
+
+==For Content Developers==
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandArtImport05.pdf Importing 3D Models]</td>
+  <td>This tutorial provides an introduction to importing existing 3D models into Open Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandWorldAssembly05.pdf Assembling Worlds]</td>
+  <td>This tutorial provides an introduction to assembling worlds. You may insert new objects into your world and move, rotate, and resize them.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Building%20an%20Open%20Wonderland%20World%20From%20Scratch Building an Open Wonderland World From Scratch]</td>
+  <td>This tutorial explains how to start with an empty world, populate it with content, and save a snapshot.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Creating%20and%20Importing%20Artwork%20for%20Non-Artists Creating and Importing Artwork for Non-Artists]</td>
+  <td>Learn to use Google !SketchUp to create simple, but attractive 3D models and import them into Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Using%20Capabilities Using Capabilities]</td>
+  <td>This is a reference guide covering the default capabilities that come bundled with Wonderland as well as the common optional capabilities.</td>
+</tr>
+<tr>
+  <td>[http://wiki.openwonderland.org/Wiki.jsp?page=Creating%20Posters Creating Posters]</td>
+  <td>This guide describes how to create in-world posters that include links to external content as well as links to locations within the virtual world.</td>
+</tr>
+<tr>
+  <td>ExportingBlenderModels</td>
+  <td>Matthew Schmidt provides advice on how to export models from Blender to import into Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://blogs.openwonderland.org/2011/09/20/subsnapshot-importer-exporter-module-available/ Saving Work with Subsnapshots]</td>
+  <td>This blog post explains Subsnapshots and how to use this import/export functionality to save work on your own computer.</td>
+</tr>
+
+<tr><td></td></tr>
+</table>
+
+==For Developers==
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[https://docs.google.com/viewer?a=v&pid=explorer&chrome=true&srcid=0B59Igj4e2v5ONjAwNjE1ZjYtZDJhNC00NTFmLWI5OTYtNWQ3ODliZTQ3OTVm&hl=en Open Wonderland: Extensible Virtual World Architecture]</td>
+  <td>This IEEE Internet Computing paper provides a high-level overview of the Wonderland architecture.</td>
+</tr>
+<tr>
+  <td width="25%">[DownloadBuildSource05 Download, Build, Configure, and Run from the Source Code]</td>
+  <td>This tutorial provides an introduction for all developers: how to download and compile the source code, configure the Wonderland distribution, and run both the server and client.</td>
+</tr>
+<tr>
+  <td class="left">[DownloadBuildModules05 Download, Build, and Deploy Optional Modules from the Source Code]</td>
+  <td class="right">This tutorial describes how developers can download and compile the source code, and deploy the optional add-on modules.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://javadoc.openwonderland.org Open Wonderland Core APIs]</td>
+  <td class="right">JavaDoc reference for all core packages and classes.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=Open%20Wonderland%20Communications%20Architecture Communications Architecture]</td>
+  <td class="right">This document describes the Open Wonderland extensible communication architecture.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.java.net/bin/view/Javadesktop/DevelopingWithNetBeansPoint5 Developing With NetBeans]</td>
+  <td class="right"> This page describes how to use !NetBeans to develop, run and debug Wonderland 0.5.</td>
+</tr>
+
+
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandWorkingWithModules05.pdf Working with Modules]</td>
+  <td class="right">This tutorial describes the basics of the Open Wonderland module system and how to install modules. Modules allow developers to extend the functionality of the platform by providing custom code and/or content. The community wiki has some notes on [http://wiki.openwonderland.org/Wiki.jsp?page=Using%20a%20database%20in%20a%20module Using a database in a module at the server-side].</td>
+</tr>
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/beginner/Wonderland_Tutorial_01.pdf Tutorial for Beginners]</td>
+  <td class="right">These two tutorials ([http://openwonderland.googlecode.com/svn/www/wiki/beginner/Wonderland_Tutorial_01.pdf Part 1], [http://openwonderland.googlecode.com/svn/www/wiki/beginner/Wonderland_Tutorial_02.pdf Part 2]) by Douglas Finnigan provide a high-level introduction to Open Wonderland for developers, describing basic concepts for all of its technologies.</td>
+</tr>
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandDevelopingNewCell05.pdf Developing a New Cell]</td>
+  <td class="right">The primary means to extend Open Wonderland is by developing a new kind of Cell. There are a number of tutorials, from basic and advanced on this page. The following four-part tutorial series goes in-depth for developers on how to create a new Cell: [http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandDevelopingNewCell05Part1.pdf Part 1], [http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandDevelopingNewCell05Part2.pdf Part 2], [http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandDevelopingNewCell05Part3.pdf Part 3], [http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandDevelopingNewCell05Part4.pdf Part 4].</td>
+</tr>
+
+<tr>
+  <td class="left">[http://code.google.com/p/openwonderland/wiki/DevelopingNewCellComponent Developing a New Cell Component (aka Capability)]</td>
+  <td class="right">In this tutorial, you will learn how to develop new cell components. A cell component is add-on functionality that can be attached to any kind of cell.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://docs.google.com/Doc?docid=0Adt0T7CUKzB9ZGNrODdxOXBfMjhncmZkM3doYg&hl=en Writing 2D Applications]</td>
+  <td class="right">This tutorial describes how to develop 2D applications in-world that use the Java Swing GUI toolkit.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandWritingPlugin05.pdf Writing a Client or Server "Plugin"]</td>
+  <td class="right">This tutorial describes how to write client and server plugins for Open Wonderland. Plugins are code that runs when either the client or server is first initialized.</td>
+</tr>
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=Sample%20HUD%20Tutorial Sample HUD Tutorial]</td>
+  <td class="right">This tutorial describes the basics of creating a window on the HUD (Heads-up display).</td>
+</tr>
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandCreatingHUD05.pdf Developing a HUD-enabled module]</td>
+  <td class="right">This more advanced tutorial describes how to develop a more complex module that displays a window on the HUD (Heads-up display).</td>
+</tr>
+
+<tr>
+  <td class="left">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/ProjectWonderlandContextMenu05.pdf Adding Entries to the Context Menu]</td>
+  <td class="right">This tutorial describes how to add entries to the right-click context menu.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=CreateModuleFromSnapshot How to Create Modules from Snapshots]</td>
+  <td class="right">Learn how to convert a snapshot into a module that will show up in the "Initial Worlds" section of the Manage Worlds page in the Server Admin Console.</td>
+</tr>
+
+<tr>
+  <td class="left">ChangingTheSkybox</td>
+  <td class="right">This brief tutorial explains how, as a developer building from source, you can easily change the skybox.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=JagWire EZ Script]</td>
+  <td class="right">Documentation for the EZScript module, one of two scripting options for Open Wonderland. Click on the "Cell Scripting" tab.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://groups.google.com/group/open-wonderland-scripting Scripting]</td>
+  <td class="right">The Open Wonderland Scripting sub-group maintains a Google Group to discuss scripting related issues. To get started with scripting, refer to the [https://sites.google.com/site/openwonderland/tutorials/scripting collection of scripting tutorials], including a guide to [https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxvcGVud29uZGVybGFuZHxneDo0YTIxZDFlZTcwZDFhYjNi Scripting Commands].</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=JMonkeyEngine%28jME%29%20Resources jMonkeyEngine (jME) Resources]</td>
+  <td class="right">This page provides a collection of web links to tutorials and documentation for jMonkeyEngine, the 3D rendering API used by Open Wonderland.</td>
+</tr>
+<tr>
+  <td class="left">[https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxvcGVud29uZGVybGFuZHxneDoyZjViZDQ3MzVmYjM4MzJl MT-Game Programming Guide]</td>
+  <td class="right">Programming guide for the MT (Multi-Threaded) Game layer on top of jMonkeyEngine ([https://sites.google.com/site/openwonderland/archive/MTGameProgGuide.odt?attredirects=0&d=1 document source], [https://sites.google.com/site/openwonderland/archive/MTGameProgGuide.pdf?attredirects=0&d=1 download PDF])</td>
+</tr>
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=JVoiceBridge%20Developer%20Guide jVoiceBridge Developer's Guide]</td>
+  <td class="right">This guide covers topics such as building and running the voice bridge, configuring a VoIP to PSTN gateway, parameters for call setup, technical specs, and troubleshooting help.</td>
+</tr>
+
+<tr>
+  <td class="left">[http://wiki.openwonderland.org/Wiki.jsp?page=Topics  Community Documentation]</td>
+  <td class="right">A wiki containing documents for features being worked on by the community including [http://wiki.openwonderland.org/Wiki.jsp?page=Development%20tips%20and%20tricks Development Tips and Tricks], [http://wiki.openwonderland.org/Wiki.jsp?page=Sysadmin%20Tips System Admin Tips], and [http://wiki.openwonderland.org/Wiki.jsp?page=Groups%20Security%20Tips Group Security Tips]. ([http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandCommunity05 Old Community Wiki])</td>
+</tr>
+<tr>
+  <td class="left">[http://wiki.java.net/bin/view/Javadesktop/WonderlandReleasepoint5 Version 0.5 Technical Documents]</td>
+  <td class="right">A wiki containing technical documents and plans for Open Wonderland v0.5</td>
+</tr>
+<tr><td></td></tr>
+</table>
+
+==For Students==
+<table cellpadding="5" width="100%">
+<tr>
+  <td class="left" width="25%">[http://openwonderland.googlecode.com/svn/www/wiki/backup/pdf/StudentProjects.pdf Project Ideas for Students (and others)]</td>
+  <td class="right">An ever-growing list of Wonderland projects, organized by level-of-effort, suitable for students or others interesting in extending Wonderland.</td>
+</tr>
+<tr><td></td></tr>
+</table>
+
+==Historic==  
+(documents are now out-of-date)
+<table cellpadding="5" width="100%">
+<tr>
+  <td width="25%">[http://wiki.java.net/bin/view/Javadesktop/WonderlandRoadmap Project Roadmap and Release Plan Estimates]</td>
+  <td>Our best guess at the timeframes for the upcoming releases and what will be included in them</td>
+</tr>
+<tr>
+  <td>[http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandResources Multimedia Resources]</td>
+  <td>This page has a collection of videos, presentations, screenshots, and web resources on Open Wonderland.</td>
+</tr>
+<tr>
+  <td>[http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandFeatureWishList Feature Wish List]</td>
+  <td>This page has a collection of proposals for new small-scale features in Open Wonderland, suggested both by the core team and the community.</td>
+</tr>
+<tr>
+  <td>[http://wiki.java.net/bin/view/Javadesktop/ProjectWonderlandProposals Proposals]</td>
+  <td>This page has a collection of proposals for new large-scale features in Open Wonderland, suggested both by the core team and the community.</td>
+</tr>
+<tr><td></td></tr>
+</table>
